@@ -18,6 +18,9 @@ func getRoutes() {
 		c.JSON(http.StatusOK, gin.H{"project": "lightweight-IaaS-platform-conbtroller", "repository": "https://github.com/prateek-yadu/lightweight-IaaS-platform/tree/main/controller-api"})
 	})
 
+	api := router.Group("/api")
+	instanceRoute(api)
+
 }
 
 // Run will start the server
