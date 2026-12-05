@@ -7,6 +7,7 @@ import { DatabaseModule } from './database/database.module.js';
 import { ConfigModule } from '@nestjs/config';
 import { PlansModule } from './plans/plans.module.js';
 import { RegionsModule } from './regions/regions.module.js';
+import { ServersModule } from './servers/servers.module.js';
 
 @Module({
   imports: [
@@ -16,6 +17,7 @@ import { RegionsModule } from './regions/regions.module.js';
     DatabaseModule,
     PlansModule,
     RegionsModule,
+    ServersModule,
   ],
   controllers: [AppController],
   providers: [AppService],
